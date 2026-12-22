@@ -1,6 +1,8 @@
 <div align="center">
   <h1>Hi, I'm Zacodec 👋</h1>
-  <h3>Student Developer · AI/NLP · Full-Stack Web</h3>
+  <a href="https://github.com/zainmustafam977">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Student+Developer;Exploring+AI+%26+NLP;Building+Web+Applications;Learning+by+Building" alt="Animated text: Student Developer; Exploring AI and NLP; Building Web Applications; Learning by Building">
+  </a>
   <p>I build practical software projects and explore how AI, data, and thoughtful interfaces can solve real problems.</p>
   <p>
     <a href="#featured-projects">Featured projects</a> ·
