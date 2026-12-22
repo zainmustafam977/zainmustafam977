@@ -114,6 +114,8 @@ mindset   : automate it, secure it, verify it
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<img src="https://raw.githubusercontent.com/zainmustafam977/zainmustafam977/output/snake.svg" width="100%" alt="Contribution snake" />
+
 ## 06 // HANDSHAKE
 
 ```console
