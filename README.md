@@ -2,6 +2,8 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Terminal: Muhammad Zain, DevOps Engineer and Security Handler at Astute Softwares" />
 
+<img src="./assets/roles.svg" width="100%" alt="Securing applications, automating deployments, building AI media pipelines, researching LLM productivity" />
+
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14)](https://www.linkedin.com/in/muhammad-zain-appsec/)
 [![GitHub](https://img.shields.io/badge/GITHUB-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14&logo=github&logoColor=39ff14)](https://github.com/zainmustafam977)
 [![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14&logo=huggingface&logoColor=39ff14)](https://huggingface.co/ZACODEC)
@@ -10,7 +12,7 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 01 // WHOAMI
 
@@ -24,12 +26,16 @@ domains   : [DevOps, Application Security, Network Security, AI Automation]
 mindset   : automate it, secure it, verify it
 ```
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 02 // ACCESS_LOG
 
 | Node | Position | Links |
 |:--|:--|:--|
 | 💼 **Astute Softwares** | DevOps Engineer & Security Handler | [Website](https://astutesoftwares.com/) · [LinkedIn](https://www.linkedin.com/company/astutesoftwares) |
 | 🎓 **UMT** | CGPA 3.33 | [Website](https://www.umt.edu.pk/) |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 03 // OPERATIONS
 
@@ -66,11 +72,7 @@ mindset   : automate it, secure it, verify it
 <summary><b>⚙️ How the Shorts pipeline works</b></summary>
 <br>
 
-```mermaid
-flowchart LR
-    A[Long-form video] --> B[Transcribe] --> C[AI clip selection]
-    C --> D[9:16 reframe] --> E[Captions] --> F[Publish]
-```
+<img src="./assets/pipeline.svg" width="100%" alt="Pipeline: ingest, transcribe, AI select, reframe, caption, publish" />
 
 </details>
 
@@ -84,6 +86,8 @@ flowchart LR
 | [System Update Script](https://github.com/zainmustafam977/update) | Updates installed apps and cleans temporary files. |
 
 </details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 04 // ARSENAL
 
@@ -99,12 +103,16 @@ flowchart LR
 **AI**<br>
 ![NLP](https://img.shields.io/badge/NLP-0a0e0a?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-0a0e0a?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-0a0e0a?style=flat-square) ![Gradio](https://img.shields.io/badge/Gradio-0a0e0a?style=flat-square&logo=gradio&logoColor=white)
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 05 // TELEMETRY
 
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zainmustafam977&theme=github_dark" width="100%" alt="Contribution summary" />
 <img src="https://streak-stats.demolab.com?user=zainmustafam977&background=0a0e0a&border=1f6f2a&ring=39ff14&fire=39ff14&currStreakLabel=39ff14&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak" />
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 06 // HANDSHAKE
 
