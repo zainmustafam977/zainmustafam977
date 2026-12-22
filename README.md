@@ -1,110 +1,121 @@
 <div align="center">
-  <h1>Hi, I'm Zacodec 👋</h1>
-  <a href="https://github.com/zainmustafam977">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Student+Developer;Exploring+AI+%26+NLP;Building+Web+Applications;Learning+by+Building" alt="Animated text: Student Developer; Exploring AI and NLP; Building Web Applications; Learning by Building">
-  </a>
-  <p>Turning curiosity into useful software through research, experimentation, and hands-on projects.</p>
-  <p>
-    <a href="#about">About</a> ·
-    <a href="#featured-work">Featured work</a> ·
-    <a href="#toolkit">Toolkit</a> ·
-    <a href="#connect">Connect</a>
-  </p>
-  <p>
-    <a href="https://github.com/zainmustafam977?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"></a>
-    <a href="https://zainmustafam977.github.io/LLM-Productivity-Research/"><img src="https://img.shields.io/badge/Explore-Research_Dashboard-4c6ef5?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Explore the research dashboard"></a>
-  </p>
+
+<img src="./assets/banner.svg" width="100%" alt="Terminal: Muhammad Zain, DevOps Engineer and Security Handler at Astute Softwares" />
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14)](https://www.linkedin.com/in/muhammad-zain-appsec/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14&logo=github&logoColor=39ff14)](https://github.com/zainmustafam977)
+[![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14&logo=huggingface&logoColor=39ff14)](https://huggingface.co/ZACODEC)
+
+`[ whoami ]` → [About](#01--whoami) &nbsp;|&nbsp; [Experience](#02--access_log) &nbsp;|&nbsp; [Projects](#03--operations) &nbsp;|&nbsp; [Arsenal](#04--arsenal) &nbsp;|&nbsp; [Telemetry](#05--telemetry) &nbsp;|&nbsp; [Connect](#06--handshake)
+
 </div>
 
 ---
 
-## About
+## 01 // WHOAMI
 
-I'm a student developer exploring **AI and NLP**, **data visualization**, and **web application development**. I learn by building: from research dashboards and text-analysis experiments to full-stack apps.
+```yaml
+name      : Muhammad Zain
+alias     : ZACODEC
+role      : DevOps Engineer & Security Handler
+company   : Astute Softwares
+education : University of Management and Technology (CGPA 3.33)
+domains   : [DevOps, Application Security, Network Security, AI Automation]
+mindset   : automate it, secure it, verify it
+```
 
-### Areas I explore
+## 02 // ACCESS_LOG
 
-| AI & research | Data & visualization | Web applications |
+| Node | Position | Links |
 |:--|:--|:--|
-| NLP experiments and model evaluation | Interactive dashboards and statistical analysis | Responsive interfaces and end-to-end app flows |
+| 💼 **Astute Softwares** | DevOps Engineer & Security Handler | [Website](https://astutesoftwares.com/) · [LinkedIn](https://www.linkedin.com/company/astutesoftwares) |
+| 🎓 **UMT** | CGPA 3.33 | [Website](https://www.umt.edu.pk/) |
 
-## Featured work
+## 03 // OPERATIONS
 
-<details open>
-  <summary><strong>LLM Programming Productivity Research</strong> · interactive research dashboard</summary>
-  <br>
-  A team research project studying how autocomplete and conversational AI tools affect programming speed, code quality, and developer experience.
-  <br><br>
-  <strong>Inside the project</strong>
-  <ul>
-    <li>Interactive dashboard with 38 charts covering performance, quality, user experience, and correlations.</li>
-    <li>Analysis based on 24 valid participants across control, autocomplete, and conversational-AI conditions.</li>
-    <li>Reports statistical comparisons, including effect sizes, rather than relying only on impressions.</li>
-  </ul>
-  <strong>Stack:</strong> HTML · CSS · JavaScript · Chart.js · data analysis
-  <br><br>
-  <a href="https://zainmustafam977.github.io/LLM-Productivity-Research/">↗ Live dashboard</a> · <a href="https://github.com/zainmustafam977/LLM-Productivity-Research">Source repository</a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zainmustafam977/YT-AUTOMATION-Clipping">🎬 YT Automation Clipping</a></h3>
+<p>Turns long-form video into captioned 9:16 Shorts with AI clip selection, face tracking and publishing.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>FFmpeg</code> <code>Whisper</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zainmustafam977/LLM-Productivity-Research">📊 LLM Productivity Research</a></h3>
+<p>Team study of autocomplete and conversational AI in programming: 24 valid participants, 38 interactive charts.</p>
+<p><code>Jupyter</code> <code>JavaScript</code> <code>Chart.js</code></p>
+<p><a href="https://zainmustafam977.github.io/LLM-Productivity-Research/"><b>Live dashboard ↗</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zainmustafam977/ai-text-detector-ensemble">🔍 AI Text Detector</a></h3>
+<p>Ensemble of RoBERTa, GPT-2 perplexity and sentence burstiness. Results are estimates, not proof of authorship.</p>
+<p><code>Python</code> <code>NLP</code> <code>Gradio</code></p>
+<p><a href="https://huggingface.co/spaces/ZACODEC/ai-text-detector-ensemble"><b>Try it ↗</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/zainmustafam977/wireguard.sc">🔐 WireGuard Tunnel Manager</a></h3>
+<p>Multi-tunnel control for Windows with auto-reconnect, diagnostics, notifications and backups.</p>
+<p><code>PowerShell</code> <code>WireGuard</code> <code>Networking</code></p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>⚙️ How the Shorts pipeline works</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    A[Long-form video] --> B[Transcribe] --> C[AI clip selection]
+    C --> D[9:16 reframe] --> E[Captions] --> F[Publish]
+```
+
 </details>
 
 <details>
-  <summary><strong>AI Text Detector Ensemble</strong> · experimental NLP project</summary>
-  <br>
-  A research-oriented tool that combines several signals to estimate whether text may be AI-generated.
-  <br><br>
-  <strong>Approach:</strong> RoBERTa classification · GPT-2 perplexity · sentence burstiness · confidence scoring
-  <br><br>
-  <strong>Important limitation:</strong> detector output is only an estimate. False positives are possible, especially for formal or technical human writing, so results should not be treated as proof of authorship.
-  <br><br>
-  <strong>Stack:</strong> Python · Gradio · NLP
-  <br><br>
-  <a href="https://github.com/zainmustafam977/ai-text-detector-ensemble">Source repository</a>
+<summary><b>🧰 More Windows utilities</b></summary>
+<br>
+
+| Project | Purpose |
+|:--|:--|
+| [VBS Disabler](https://github.com/zainmustafam977/vbs-disabler-windows11) | Resolves VMware virtualization conflicts on Windows 11. It lowers OS protections, so use knowingly. |
+| [System Update Script](https://github.com/zainmustafam977/update) | Updates installed apps and cleans temporary files. |
+
 </details>
 
-<details>
-  <summary><strong>Spendly Expense Tracker</strong> · full-stack web application</summary>
-  <br>
-  A personal finance app for recording income and expenses, reviewing summaries, and exploring spending through dashboard charts.
-  <br><br>
-  <strong>Features:</strong> transaction categories and filters · income/expense summaries · dashboard charts · authenticated app flows
-  <br><br>
-  <strong>Stack:</strong> React · Vite · Node.js · Express · SQLite
-  <br><br>
-  <a href="https://github.com/zainmustafam977/Expense-Tracker">Source repository</a>
-</details>
+## 04 // ARSENAL
 
-## Project snapshot
+**Languages**<br>
+<img src="https://skillicons.dev/icons?theme=dark&i=python,js,html,css,powershell" alt="Python, JavaScript, HTML, CSS, PowerShell" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Research_participants-24-2563EB?style=for-the-badge" alt="24 valid research participants">
-  <img src="https://img.shields.io/badge/Interactive_research_charts-38-7C3AED?style=for-the-badge" alt="38 interactive research charts">
-  <a href="https://zainmustafam977.github.io/LLM-Productivity-Research/"><img src="https://img.shields.io/badge/Live_project-Available-16A34A?style=for-the-badge" alt="Research dashboard available online"></a>
-</p>
+**Web & Data**<br>
+<img src="https://skillicons.dev/icons?theme=dark&i=fastapi,react,vite,nodejs,express,sqlite" alt="FastAPI, React, Vite, Node.js, Express, SQLite" />
 
-These figures describe the research dashboard project, not personal GitHub activity.
+**Tooling**<br>
+<img src="https://skillicons.dev/icons?theme=dark&i=git,github,githubactions,windows" alt="Git, GitHub, GitHub Actions, Windows" />
 
-## Toolkit
+**AI**<br>
+![NLP](https://img.shields.io/badge/NLP-0a0e0a?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-0a0e0a?style=flat-square) ![Whisper](https://img.shields.io/badge/Whisper-0a0e0a?style=flat-square) ![Gradio](https://img.shields.io/badge/Gradio-0a0e0a?style=flat-square&logo=gradio&logoColor=white)
 
-Technologies represented across my public projects:
-
-**Languages**  
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-
-**Web & data**  
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js">
-
-**AI & research**  
-<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/NLP-Research-7C3AED?style=flat-square" alt="Natural language processing">
-
-## Explore more
-
-My repositories also include coursework, experiments, and other prototypes. [Browse all public repositories →](https://github.com/zainmustafam977?tab=repositories)
-
-## Connect
-
-For project questions or collaboration, reach me through [GitHub](https://github.com/zainmustafam977) or open a discussion on a repository.
-
----
+## 05 // TELEMETRY
 
 <div align="center">
-  <sub>Curious minds build better things. Thanks for visiting!</sub>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zainmustafam977&theme=github_dark" width="100%" alt="Contribution summary" />
+<img src="https://streak-stats.demolab.com?user=zainmustafam977&background=0a0e0a&border=1f6f2a&ring=39ff14&fire=39ff14&currStreakLabel=39ff14&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak" />
+</div>
+
+## 06 // HANDSHAKE
+
+```console
+visitor@web:~$ connect --to muhammad-zain --topics "devops, appsec, ai-automation"
+[+] channel open: LinkedIn
+```
+
+<div align="center">
+
+[![Establish connection](https://img.shields.io/badge/ESTABLISH_CONNECTION-0a0e0a?style=for-the-badge&labelColor=0a0e0a&color=39ff14)](https://www.linkedin.com/in/muhammad-zain-appsec/)
+
+<sub><code>// stay curious. test responsibly. ship securely.</code></sub>
 </div>
